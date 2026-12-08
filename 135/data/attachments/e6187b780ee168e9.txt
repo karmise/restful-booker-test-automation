@@ -1,0 +1,1 @@
+2026-12-08 12:39:37 | WARNING  | fixtures.ui.reporting | Could not capture browser state at failure: Browser closed during capture
